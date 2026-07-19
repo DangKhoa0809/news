@@ -1,0 +1,1 @@
+#Instructions for Claude: READ THIS FILE BEFORE DOING EVERYTHING !
